@@ -13,6 +13,10 @@ Sebenernya gaush pake command git add . juga gapapa kan dari menu source control
 Sama halnya dengan git commit -m di menu source control git nya juga udh disediain 
 
 
+Jangan buat file baru di main branch JADI buat branch baru, langkahnya:
+1. git checkout -b 'nama cabang baru' --> ini buat switch ke branch baru nya
+2. baru develop di branch baru ini
+
 
 BEDANYA GIT DAN GITHUB:
 - Git itu me-manage kode secara lokal

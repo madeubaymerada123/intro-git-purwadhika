@@ -1,10 +1,19 @@
 1. git add . : buat add perubahan kode ke git
 2. git commit -m "comment" : membuat komen/message untuk memberi tahu perubahan apa yang kita buat 
 3. git log: untuk melihat history perubahan commit kita sebelumnya
+4. git remote -v : untuk memastikan bahwa repository yg kita add pakai git remote origin sudah terdaftar di git local atau belum
 
+5. git branch -M main:
+
+6. git push -u origin main
 
 Notes:
 Sebenernya gaush pake command git add . juga gapapa kan dari menu source control git ada logo + untuk add ke stage changes dan - untuk undo hal tsb
 
 Sama halnya dengan git commit -m di menu source control git nya juga udh disediain 
 
+
+
+BEDANYA GIT DAN GITHUB:
+- Git itu me-manage kode secara lokal
+- Github bisa me-manage secara global

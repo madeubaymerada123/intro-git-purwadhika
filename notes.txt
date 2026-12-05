@@ -1,3 +1,10 @@
 1. git add . : buat add perubahan kode ke git
 2. git commit -m "comment" : membuat komen/message untuk memberi tahu perubahan apa yang kita buat 
 3. git log: untuk melihat history perubahan commit kita sebelumnya
+
+
+Notes:
+Sebenernya gaush pake command git add . juga gapapa kan dari menu source control git ada logo + untuk add ke stage changes dan - untuk undo hal tsb
+
+Sama halnya dengan git commit -m di menu source control git nya juga udh disediain 
+
